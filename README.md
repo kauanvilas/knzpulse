@@ -38,7 +38,7 @@ Um app só pra enxergar, entender e controlar sua máquina no Windows 11: sensor
 
 ## ⬇ Instalação
 
-1. Baixe o **[KNZ-Pulse-Setup-1.2.0.exe](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.0/KNZ-Pulse-Setup-1.2.0.exe)** (60,7 MB).
+1. Baixe o **[KNZ-Pulse-Setup-1.2.0.exe](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.0/KNZ-Pulse-Setup-1.2.0.exe)** (60,8 MB).
 2. Execute o instalador — ele é só em português e já leva tudo o que precisa.
 3. Pronto: a janela abre sem administrador; só um componente pequeno e separado, o Helper, roda elevado para ler os sensores protegidos.
 
@@ -48,7 +48,7 @@ Um app só pra enxergar, entender e controlar sua máquina no Windows 11: sensor
 **SHA-256 do instalador**
 
 ```
-3D35E975D8385043DC21CCEC996FD09DF9D8D44745607D8BBFC0234D888516B1
+20ec1048a0319aaf4a460b8fb3237094cb2c96ba4b2305bfa75901d5b8eb65ff
 ```
 
 ## 🛡 Segurança em primeiro lugar
