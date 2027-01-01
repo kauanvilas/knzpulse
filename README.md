@@ -49,7 +49,7 @@ Sem conta, sem anúncios e sem enviar seus dados para lugar nenhum.
 
 <sub>As telas do overlay e da curva da GPU usam números de exemplo.</sub>
 
-## 🛡️ Por que confiar
+## 🔒 Por que confiar
 
 Um programa que mexe em fans e placa de vídeo precisa merecer sua confiança. Estes são os compromissos do KNZ Pulse.
 
