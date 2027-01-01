@@ -19,11 +19,9 @@ Sem conta, sem anúncios e sem enviar seus dados para lugar nenhum.
 
 <br>
 
-<img src="img/v1.2.1-fans.png" alt="Tela Fans do KNZ Pulse, com a rotação de cada fan e o botão que alterna entre Padrão e KNZ controla">
-
 </div>
 
-## ✨ O que você ganha
+## ✨ O que o KNZ Pulse faz
 
 | | |
 |---|---|
