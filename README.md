@@ -8,12 +8,12 @@
 
 *Forge the core. Take command.*
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.2.0-3CC8DC?style=flat-square)](https://github.com/kauanvilas/knzpulse/releases/tag/v1.2.0)
-[![Windows 11](https://img.shields.io/badge/Windows-11-101113?style=flat-square&logo=windows11&logoColor=white)](https://github.com/kauanvilas/knzpulse/releases/tag/v1.2.0)
-[![Download](https://img.shields.io/badge/download-instalador-5CCB95?style=flat-square)](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.0/KNZ-Pulse-Setup-1.2.0.exe)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.2.1-3CC8DC?style=flat-square)](https://github.com/kauanvilas/knzpulse/releases/tag/v1.2.1)
+[![Windows 11](https://img.shields.io/badge/Windows-11-101113?style=flat-square&logo=windows11&logoColor=white)](https://github.com/kauanvilas/knzpulse/releases/tag/v1.2.1)
+[![Download](https://img.shields.io/badge/download-instalador-5CCB95?style=flat-square)](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.1/KNZ-Pulse-Setup-1.2.1.exe)
 [![Site](https://img.shields.io/badge/site-knzpulse-3CC8DC?style=flat-square)](https://kauanvilas.github.io/knzpulse/)
 
-[**⬇ Baixar o KNZ Pulse 1.2.0**](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.0/KNZ-Pulse-Setup-1.2.0.exe) ·
+[**⬇ Baixar o KNZ Pulse 1.2.1**](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.1/KNZ-Pulse-Setup-1.2.1.exe) ·
 [🎬 Assistir ao vídeo](https://kauanvilas.github.io/knzpulse/#video) ·
 [🌐 Site](https://kauanvilas.github.io/knzpulse/)
 
@@ -30,15 +30,15 @@ Um app só pra enxergar, entender e controlar sua máquina no Windows 11: sensor
 | 👀 **Seu PC em uma olhada** | Hoje e Seu PC resumem o estado da máquina; Sensores mostra tudo o que o PC mede, com gráfico por sensor |
 | 🎮 **Overlay do seu jeito** | 11 formatos prontos ou monte o seu no editor visual, com lugar na tela e cores próprias — só aparece em jogo |
 | 🎯 **Limitador de FPS próprio** | FPS no limite que você escolher, sem RTSS. Em jogo com anti-cheat, o KNZ avisa e não entra |
-| 🌀 **Fans sob suas curvas** | Calibração por ventoinha, curva arrastável e modo Padrão que devolve o controle ao hardware |
-| ⚡ **Overclock de GPU seguro** | Controles e curva do chip com teste de 15 segundos: só vale depois que você confirma |
+| 🌀 **Fans sob suas curvas** | Sua escolha volta sozinha; curvas pela peça mais quente, até 5 perfis, calibração e modo Padrão que devolve o controle ao hardware |
+| ⚡ **Overclock de GPU seguro** | Editor de curva em janela própria, perfis e teste com prazo: só vale depois que você confirma |
 | 📈 **Histórico e tempo** | Como o PC se comportou, o que travou e por quê, e para onde foi o seu tempo em cada jogo e app |
 | 🏁 **Benchmark e stress test** | Meça e compare; leve a máquina ao máximo, com limite e parada automática |
 | 🎨 **Do seu jeito** | Temas Escuro, OLED e Claro, cor de acento, busca com `Ctrl+K`, alertas, widget e backup |
 
 ## ⬇ Instalação
 
-1. Baixe o **[KNZ-Pulse-Setup-1.2.0.exe](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.0/KNZ-Pulse-Setup-1.2.0.exe)** (60,8 MB).
+1. Baixe o **[KNZ-Pulse-Setup-1.2.1.exe](https://github.com/kauanvilas/knzpulse/releases/download/v1.2.1/KNZ-Pulse-Setup-1.2.1.exe)** (59,2 MB).
 2. Execute o instalador — ele é só em português e já leva tudo o que precisa.
 3. Pronto: a janela abre sem administrador; só um componente pequeno e separado, o Helper, roda elevado para ler os sensores protegidos.
 
@@ -48,7 +48,7 @@ Um app só pra enxergar, entender e controlar sua máquina no Windows 11: sensor
 **SHA-256 do instalador**
 
 ```
-20ec1048a0319aaf4a460b8fb3237094cb2c96ba4b2305bfa75901d5b8eb65ff
+ea3466bbbfe234e00d52986e3f5602ec7fec82bb89211035ab592bb79675e913
 ```
 
 ## 🛡 Segurança em primeiro lugar
@@ -86,7 +86,7 @@ Pela desinstalação normal do Windows. Ela remove o programa, as entradas de in
 
 ## 🎬 Vídeo
 
-O vídeo de apresentação (1 min 57 s, 1080p) está no [site](https://kauanvilas.github.io/knzpulse/#video) e anexado na [Release 1.2.0](https://github.com/kauanvilas/knzpulse/releases/tag/v1.2.0).
+O vídeo de apresentação (1 min 57 s, 1080p) está no [site](https://kauanvilas.github.io/knzpulse/#video).
 
 ---
 
