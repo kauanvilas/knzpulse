@@ -198,8 +198,8 @@ footer{border-top:1px solid var(--line);padding:18px max(4vw,16px)}footer .w{dis
 
 <section class="band field" id="placa" style="--hue:#5fc47c"><div class="w two">
   <div>
-    <h2 data-in>Overclock que só vale depois do teste</h2>
-    <p class="lead" data-in>O KNZ aplica, força a placa e pergunta se você quer manter. Se você não responder, tudo volta ao que era. Experimente aqui.</p>
+    <h2 data-in>Overclock com teste que volta sozinho</h2>
+    <p class="lead" data-in>Em Testar, o KNZ força a placa e pergunta se você quer manter. Se você não responder, tudo volta ao que era. Já Aplicar vale na hora, sem teste. Experimente o teste aqui.</p>
   </div>
   <div class="panel" data-in>
     <div id="gst"></div>
@@ -372,11 +372,11 @@ let gs='idle',kept=0,left=0,gt=0;const mh=$('mhz');
 const vf=()=>{const s=$('vf'),W=s.clientWidth,f=x=>150-118*x**.55,o=+mh.value/200*26,p=a=>Array.from({length:41},(_,i)=>(i/40*W).toFixed(1)+','+(f(.05+i/40*.95)-a*Math.min(1,i/14)).toFixed(1)).join(' ');
   s.innerHTML=`<path d="M0 160H${W}" stroke="var(--line)"/><polyline points="${p(0)}" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="5 5"/><polyline points="${p(o)}" fill="none" stroke="${gs==='kept'?'var(--good)':'var(--cy)'}" stroke-width="3.500"/>`;$('mv').textContent='+'+mh.value+' MHz'};
 const gp=(anim)=>{const n=mh.value,B=(id,t,c='')=>`<button type="button" data-a="${id}" class="${c}">${t}</button>`;
-  const S={idle:['',ic('check'),kept?`Usando +${kept} MHz`:'Placa no padrão de fábrica','Escolha a velocidade e teste.',B('go','Aplicar e testar','main')+(kept?B('zero','Voltar ao padrão'):'')],
+  const S={idle:['',ic('check'),kept?`Usando +${kept} MHz`:'Placa no padrão de fábrica','Escolha a velocidade e teste.',B('go','Testar','main')+(kept?B('zero','Voltar ao padrão'):'')],
   test:['warn',left,`Forçando a placa: ${left===1?'falta':'faltam'} ${left} s`,'Se algo der errado, volta sozinho ao que era.',B('stop','Parar o teste')],
   ask:['',ic('check'),'O teste terminou. Quer manter?',`Sem resposta, volta em ${left} s.`,B('keep','Manter','main')+B('back','Voltar ao que era')],
   kept:['',ic('check'),`Mantido: +${kept} MHz`,'O ajuste passou no teste e foi confirmado.',B('zero','Voltar ao padrão')],
-  back:['warn',ic('undo-2'),'Voltou ao que era',kept?`A placa está em +${kept} MHz.`:'A placa está no padrão de fábrica.',B('go','Aplicar e testar','main')]}[gs];
+  back:['warn',ic('undo-2'),'Voltou ao que era',kept?`A placa está em +${kept} MHz.`:'A placa está no padrão de fábrica.',B('go','Testar','main')]}[gs];
   $('gst').innerHTML=hero(...S.slice(0,4)).replace(' data-in','');$('gbt').innerHTML=S[4];mh.disabled=gs==='test'||gs==='ask';if(anim)pop($('gst').firstChild);vf()};
 const to=(s,sec=0)=>{const f=$('gbt').contains(document.activeElement);clearInterval(gt);gs=s;left=sec;gp(1);if(f)$('gbt').querySelector('button').focus();if(sec)gt=setInterval(()=>{if(--left>0){const k=document.activeElement?.dataset?.a;gp();if(k)$('gbt').querySelector(`[data-a=${k}]`)?.focus();return}if(s==='test')to('ask',10);else{mh.value=kept;to('back')}},1000)};
 $('gbt').onclick=e=>{const a=e.target.dataset.a;if(a==='go')to('test',5);if(a==='keep'){kept=+mh.value;to('kept')}if(a==='back'||a==='stop'){mh.value=kept;to('back')}if(a==='zero'){kept=0;mh.value=0;to('idle')}};
